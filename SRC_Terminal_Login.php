@@ -8,7 +8,7 @@ $user = '';
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $user = $_POST['User'] ?? '';
     $password = $_POST['Pass'] ?? '';
-    $loginSucceeded = ($user === 'Placeholder' && $password === 'Placeholder');
+    $loginSucceeded = ($user === 'Henry' && $password === 'PcObIg==');
 }
 ?>
 <!DOCTYPE html>
@@ -69,5 +69,102 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <?php endif; ?>
     </script>
 </body>
-</html>
-<!--placeholder number-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+<!--Were you looking for something ?-->
