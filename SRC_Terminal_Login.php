@@ -15,6 +15,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <html>
 <head>
     <meta charset="UTF-8">
+    <link rel="shortcut icon" href="SRC LOG0.png" type="image/x-icon" />
     <title>SRC Terminal Login</title>
     <link rel="stylesheet" href="Style.css">
 </head>
